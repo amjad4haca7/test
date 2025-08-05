@@ -7,7 +7,7 @@ class Appliance:
         self.capacity=float(input("Enter capacity (in KG) : "))
         self.status='OFF'
         print('\n---- Menu ----\n1. Turn ON\n2. Turn OFF\n3. Set Wash Mode\n4. Start Washing\n5. Show Appliance Info\n6.Exit')
-        print("bleeeh")
+        
         
     def turn_on(self):
         self.status='ON'
